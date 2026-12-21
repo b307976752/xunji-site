@@ -72,6 +72,7 @@
       <button data-lang="zh-Hant" onclick="showLang('zh-Hant', this)">繁體中文</button>
       <button data-lang="en" onclick="showLang('en', this)">English</button>
       <button data-lang="ja" onclick="showLang('ja', this)">日本語</button>
+      <button data-lang="ko" onclick="showLang('ko', this)">한국어</button>
     </div>
     <div class="card">
       <section id="zh-Hans" class="active">
@@ -118,6 +119,15 @@
         </ul>
         <p>お問い合わせ：<a href="mailto:bao307976752@gmail.com">bao307976752@gmail.com</a> · <a href="./privacy-policy.html">プライバシーポリシー</a></p>
       </section>
+
+      <section id="ko">
+        <h1>Xunji · 기술 지원 및 자주 묻는 질문</h1>
+        <ul>
+          <li><strong>새 iPhone / iPad로 데이터를 옮기려면?</strong> 기존 기기의 「설정 → 백업 및 복원」에서 모든 사진이 포함된 ZIP 백업을 무료로 내보낸 뒤 새 기기에서 복원하세요.</li>
+          <li><strong>Pro 평생 구매를 복원하려면?</strong> 설정 화면 하단의 「구매 복원」 버튼을 눌러 동일한 Apple ID로 구매 내역을 복원하세요.</li>
+        </ul>
+        <p>문의 이메일: <a href="mailto:bao307976752@gmail.com">bao307976752@gmail.com</a> · <a href="./privacy-policy.html">개인정보 처리방침</a></p>
+      </section>
     </div>
   </main>
   <script>
@@ -133,6 +143,7 @@
       let pick = 'zh-Hans';
       if (nav.startsWith('en')) pick = 'en';
       else if (nav.startsWith('ja')) pick = 'ja';
+      else if (nav.startsWith('ko')) pick = 'ko';
       else if (nav.includes('hant') || nav.includes('tw') || nav.includes('hk')) pick = 'zh-Hant';
       const btn = document.querySelector(`.tabs button[data-lang="${pick}"]`);
       if (btn) showLang(pick, btn);
