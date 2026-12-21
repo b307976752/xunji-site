@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>寻迹 Xunji · 隐私政策 / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #F5F4ED;
+      --card: #FFFFFF;
+      --text: #1B2129;
+      --muted: #525B66;
+      --brand: #9A6712;
+      --brand-bg: #F8EED8;
+      --border: #E2DFD2;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0E1117;
+        --card: #161B24;
+        --text: #F5F4ED;
+        --muted: #9CA3AF;
+        --brand: #F0C46C;
+        --brand-bg: rgba(240, 196, 108, 0.14);
+        --border: rgba(255, 255, 255, 0.12);
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    main { max-width: 780px; margin: 28px auto; padding: 0 20px 56px; }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+    .tabs button {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .tabs button.active {
+      background: var(--brand);
+      color: #16181D;
+      border-color: var(--brand);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 28px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--brand-bg);
+      color: var(--brand);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+    h1 { margin: 0 0 10px; font-size: 26px; letter-spacing: -0.01em; }
+    h2 { margin: 24px 0 8px; font-size: 17px; color: var(--brand); }
+    p, li { color: var(--muted); font-size: 15px; }
+    ul { padding-left: 20px; }
+    a { color: var(--brand); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    section { display: none; }
+    section.active { display: block; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="tabs">
+      <button class="active" data-lang="zh-Hans" onclick="showLang('zh-Hans', this)">简体中文</button>
+      <button data-lang="zh-Hant" onclick="showLang('zh-Hant', this)">繁體中文</button>
+      <button data-lang="en" onclick="showLang('en', this)">English</button>
+      <button data-lang="ja" onclick="showLang('ja', this)">日本語</button>
+    </div>
+    <div class="card">
+      <section id="zh-Hans" class="active">
+        <span class="badge">生效日期：2026 年 12 月 · 本地优先隐私架构</span>
+        <h1>寻迹（Xunji）· 隐私政策</h1>
+        <p>「寻迹（Xunji）」是一款面向家庭日常收纳与寻物的本地优先（Local-First）应用。我们高度重视您与家人的居家隐私：本应用无需注册账号，不展示广告，不接入任何第三方统计、追踪或云端分析 SDK。</p>
+
+        <h2>1. 数据存储与收集说明</h2>
+        <p><strong>我们不收集、不上传、不出售也不与任何第三方共享您的个人数据。</strong>您记录的所有物品文字、收纳位置（房间/柜子/柜内层）、照片及缩略图均 100% 存储在您设备的本地应用沙盒中。</p>
+
+        <h2>2. 系统权限使用说明</h2>
+        <ul>
+          <li><strong>相机权限</strong>：仅用于拍摄您要记录的物品照片，拍摄后自动压缩并仅保存在本机。</li>
+          <li><strong>照片图库权限</strong>：仅用于从相册选取已有物品图片并保存到本地寻迹档案，不扫描或上传您的其余相册内容。</li>
+          <li><strong>麦克风与语音识别权限</strong>：仅在您主动点击语音录入时用于将口述内容转为文字；应用默认优先采用 Apple 系统端侧离线语音识别（若设备未下载离线语音模型，可能回退至 Apple 系统语音识别服务，遵循 Apple 隐私条款）。</li>
+          <li><strong>面容 ID / 触控 ID 权限</strong>：仅在您开启应用隐私锁后由系统本地完成生物识别解锁，我们不会获取或存储任何生物特征信息。</li>
+        </ul>
+
+        <h2>3. 端侧智能识别（Vision OCR 与标签）</h2>
+        <p>物品照片中的文字提取（OCR）与物体标签生成均通过 Apple Vision 框架在您的设备本地离线完成，图片绝不会发送至开发者或任何外部服务器。</p>
+
+        <h2>4. 数据主权、本地备份与删除</h2>
+        <p>无论是否为 Pro 用户，您均可随时在「设置 → 本地备份与换机恢复」中免费导出包含全部位置、记录与照片的完整 ZIP 压缩包。卸载应用即可彻底清除全部本地数据。</p>
+
+        <h2>5. 应用内购买</h2>
+        <p>「寻迹 Pro」一次性买断交易完全由 Apple App Store（StoreKit 2）安全处理，开发者无法获取您的支付账号、银行卡或 Apple ID 隐私信息。</p>
+
+        <h2>6. 联系我们</h2>
+        <p>如对本隐私政策或您的隐私权利有任何疑问，欢迎直接发邮件联系：<a href="mailto:bao307976752@gmail.com">bao307976752@gmail.com</a> · <a href="./support.html">技术支持与帮助</a></p>
+      </section>
+
+      <section id="zh-Hant">
+        <span class="badge">生效日期：2026 年 12 月 · 本機優先隱私架構</span>
+        <h1>尋跡（Xunji）· 隱私權政策</h1>
+        <p>「尋跡（Xunji）」採用本機優先（Local-First）設計，免註冊帳號、無廣告，且不包含任何第三方統計或追蹤 SDK。</p>
+        <h2>1. 資料儲存與收集</h2>
+        <p><strong>我們不收集、不上傳、不分享任何個人資料。</strong>所有物品文字、收納位置與照片均僅儲存在您的裝置本機沙盒中。</p>
+        <h2>2. 系統權限</h2>
+        <ul>
+          <li><strong>相機與相簿</strong>：僅供拍攝或挑選物品照片並存於本機。</li>
+          <li><strong>麥克風與語音辨識</strong>：僅於主動語音記錄時將口述轉為文字，預設優先使用裝置端離線辨識。</li>
+          <li><strong>Face ID / Touch ID</strong>：僅供您啟用隱私鎖時進行本機驗證。</li>
+        </ul>
+        <h2>3. 裝置端智慧辨識與資料主權</h2>
+        <p>照片文字（OCR）與標籤辨識皆透過 Apple Vision 於本機完成；您隨時可免費匯出完整含照片的 ZIP 備份，或卸載 App 徹底清除資料。</p>
+        <h2>4. 聯絡我們</h2>
+        <p>聯絡信箱：<a href="mailto:bao307976752@gmail.com">bao307976752@gmail.com</a> · <a href="./support.html">技術支援</a></p>
+      </section>
+
+      <section id="en">
+        <span class="badge">Effective: December 2026 · 100% Local-First Privacy</span>
+        <h1>Xunji · Privacy Policy</h1>
+        <p>Xunji is a local-first home item organizer designed to protect your household privacy. There are no user accounts, no ads, and no third-party analytics or tracking SDKs.</p>
+
+        <h2>1. Data Collection & Storage</h2>
+        <p><strong>We do not collect, transmit, sell, or share any personal data.</strong> All item notes, storage locations (rooms, cabinets, shelves), and photos are stored exclusively on your device inside the local app sandbox.</p>
+
+        <h2>2. Device Permissions</h2>
+        <ul>
+          <li><strong>Camera</strong>: Used only when you capture a photo of an item. Photos are compressed and stored locally.</li>
+          <li><strong>Photo Library</strong>: Used only when you pick an existing photo to attach to an item record.</li>
+          <li><strong>Microphone & Speech Recognition</strong>: Used only when you tap voice dictation. Xunji prefers Apple's on-device offline speech recognition first (falling back to Apple's system speech service only if offline models are unavailable on the device).</li>
+          <li><strong>Face ID / Touch ID</strong>: Used strictly on-device when you enable the optional Privacy App Lock.</li>
+        </ul>
+
+        <h2>3. On-Device Vision OCR & Tagging</h2>
+        <p>Text recognition (OCR) and image classification run entirely on-device using Apple's Vision framework. Your photos never leave your device.</p>
+
+        <h2>4. Data Sovereignty & Backups</h2>
+        <p>You can export a complete local ZIP backup (including all records, locations, and photos) at any time for free under Settings → Backup & Restore. Uninstalling Xunji permanently deletes all local data.</p>
+
+        <h2>5. In-App Purchases</h2>
+        <p>Xunji Pro lifetime purchases are processed exclusively by Apple via StoreKit 2. We never receive your payment details or Apple ID information.</p>
+
+        <h2>6. Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy, please email <a href="mailto:bao307976752@gmail.com">bao307976752@gmail.com</a> · <a href="./support.html">Support & FAQ</a></p>
+      </section>
+
+      <section id="ja">
+        <span class="badge">発効日：2026年12月・完全ローカル優先プライバシー</span>
+        <h1>尋跡（Xunji）· プライバシーポリシー</h1>
+        <p>「尋跡（Xunji）」は、ご家庭の収納・探し物をサポートするローカル優先（Local-First）アプリです。アカウント登録、広告、外部トラッキング SDK は一切ありません。</p>
+        <h2>1. データ収集と保存</h2>
+        <p><strong>個人データの収集・送信・第三者共有は一切行いません。</strong>すべてのメモ、収納場所、写真は端末内にのみ保存されます。</p>
+        <h2>2. 端末権限について</h2>
+        <ul>
+          <li><strong>カメラ・写真</strong>：アイテムの撮影・選択および端末内保存のみに使用します。</li>
+          <li><strong>マイク・音声認識</strong>：音声入力時にのみ使用し、オンデバイス認識を優先します。</li>
+          <li><strong>Face ID / Touch ID</strong>：プライバシーロック有効時の端末内認証のみに使用します。</li>
+        </ul>
+        <h2>3. データ主権とバックアップ</h2>
+        <p>すべての記録と写真を含む ZIP バックアップはいつでも無料で書き出し可能です。アプリを削除すると端末内のデータは完全に消去されます。</p>
+        <h2>4. お問い合わせ</h2>
+        <p>ご質問は <a href="mailto:bao307976752@gmail.com">bao307976752@gmail.com</a> までご連絡ください · <a href="./support.html">サポートページ</a></p>
+      </section>
+    </div>
+  </main>
+  <script>
+    function showLang(id, btn) {
+      document.querySelectorAll('section').forEach(s => s.classList.remove('active'));
+      document.querySelectorAll('.tabs button').forEach(b => b.classList.remove('active'));
+      const target = document.getElementById(id);
+      if (target) target.classList.add('active');
+      if (btn) btn.classList.add('active');
+    }
+    (function autoDetectLang() {
+      const nav = (navigator.language || '').toLowerCase();
+      let pick = 'zh-Hans';
+      if (nav.startsWith('en')) pick = 'en';
+      else if (nav.startsWith('ja')) pick = 'ja';
+      else if (nav.includes('hant') || nav.includes('tw') || nav.includes('hk')) pick = 'zh-Hant';
+      const btn = document.querySelector(`.tabs button[data-lang="${pick}"]`);
+      if (btn) showLang(pick, btn);
+    })();
+  </script>
+</body>
+</html>

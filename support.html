@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>寻迹 Xunji · 技术支持 / Support</title>
+  <style>
+    :root {
+      --bg: #F5F4ED;
+      --card: #FFFFFF;
+      --text: #1B2129;
+      --muted: #525B66;
+      --brand: #9A6712;
+      --brand-bg: #F8EED8;
+      --border: #E2DFD2;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0E1117;
+        --card: #161B24;
+        --text: #F5F4ED;
+        --muted: #9CA3AF;
+        --brand: #F0C46C;
+        --brand-bg: rgba(240, 196, 108, 0.14);
+        --border: rgba(255, 255, 255, 0.12);
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    main { max-width: 780px; margin: 28px auto; padding: 0 20px 56px; }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+    .tabs button {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .tabs button.active {
+      background: var(--brand);
+      color: #16181D;
+      border-color: var(--brand);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 28px;
+    }
+    h1 { margin: 0 0 10px; font-size: 26px; }
+    h2 { margin: 22px 0 8px; font-size: 17px; color: var(--brand); }
+    p, li { color: var(--muted); font-size: 15px; }
+    ul { padding-left: 20px; }
+    a { color: var(--brand); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    section { display: none; }
+    section.active { display: block; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="tabs">
+      <button class="active" data-lang="zh-Hans" onclick="showLang('zh-Hans', this)">简体中文</button>
+      <button data-lang="zh-Hant" onclick="showLang('zh-Hant', this)">繁體中文</button>
+      <button data-lang="en" onclick="showLang('en', this)">English</button>
+      <button data-lang="ja" onclick="showLang('ja', this)">日本語</button>
+    </div>
+    <div class="card">
+      <section id="zh-Hans" class="active">
+        <h1>寻迹（Xunji）· 技术支持与常见问题</h1>
+        <h2>常见问题</h2>
+        <ul>
+          <li><strong>如何快速记住家中物品位置？</strong>点击首页底部「记一件」，选好房间与柜格，拍照、语音口述或输入关键词即可保存，支持连续录入与离线自动文字识别（OCR）。</li>
+          <li><strong>更换 iPhone / iPad 如何迁移数据？</strong>在旧设备打开「设置 → 本地备份与换机恢复 → 导出完整 ZIP 备份」（所有用户永久免费），再在新设备恢复购买并导入该 ZIP 包即可还原全部位置、文字与照片。</li>
+          <li><strong>已购买 Pro 买断如何恢复？</strong>请在「设置」底部点击「恢复购买」，登录同一 Apple ID 即可即时恢复终身权益。</li>
+          <li><strong>忘记物品准确名字怎么办？</strong>搜索支持中文、全拼、拼音首字母、常见同义词、物品照片包装文字（OCR）以及按房间柜格翻找。</li>
+        </ul>
+        <h2>联系开发者</h2>
+        <p>遇到问题或有任何功能建议，欢迎发送邮件至：<a href="mailto:bao307976752@gmail.com">bao307976752@gmail.com</a></p>
+        <p><a href="./privacy-policy.html">查看隐私政策 →</a></p>
+      </section>
+
+      <section id="zh-Hant">
+        <h1>尋跡（Xunji）· 技術支援與常見問題</h1>
+        <ul>
+          <li><strong>換機如何移轉資料？</strong>在舊裝置「設定 → 本地備份與換機恢復」免費匯出完整 ZIP 備份，再於新裝置匯入即可完整還原。</li>
+          <li><strong>如何恢復 Pro 買斷權益？</strong>在「設定」頁底部點擊「恢復購買」即可。</li>
+        </ul>
+        <p>聯絡支援：<a href="mailto:bao307976752@gmail.com">bao307976752@gmail.com</a> · <a href="./privacy-policy.html">隱私權政策</a></p>
+      </section>
+
+      <section id="en">
+        <h1>Xunji · Support & FAQ</h1>
+        <h2>Frequently Asked Questions</h2>
+        <ul>
+          <li><strong>How do I move my archive to a new iPhone or iPad?</strong> Go to Settings → Backup & Restore and export a free full ZIP backup (including all photos and locations). On your new device, restore your Pro purchase and import the ZIP archive.</li>
+          <li><strong>How do I restore my Xunji Pro purchase?</strong> Tap "Restore Purchases" at the bottom of the Settings screen while signed into the same Apple ID.</li>
+          <li><strong>What can I search by?</strong> Search supports keywords, Pinyin, initials, everyday synonyms, on-device OCR text from photos, and room/shelf browsing.</li>
+        </ul>
+        <h2>Contact Developer</h2>
+        <p>Need help or have feedback? Email us at <a href="mailto:bao307976752@gmail.com">bao307976752@gmail.com</a></p>
+        <p><a href="./privacy-policy.html">Read Privacy Policy →</a></p>
+      </section>
+
+      <section id="ja">
+        <h1>尋跡（Xunji）· サポート＆よくある質問</h1>
+        <ul>
+          <li><strong>機種変更時のデータ移行：</strong>「設定 → バックアップと復元」から写真込みの ZIP バックアップを無料で書き出し、新しい端末で読み込んでください。</li>
+          <li><strong>Pro 購入の復元：</strong>設定画面下部の「購入を復元」をタップしてください。</li>
+        </ul>
+        <p>お問い合わせ：<a href="mailto:bao307976752@gmail.com">bao307976752@gmail.com</a> · <a href="./privacy-policy.html">プライバシーポリシー</a></p>
+      </section>
+    </div>
+  </main>
+  <script>
+    function showLang(id, btn) {
+      document.querySelectorAll('section').forEach(s => s.classList.remove('active'));
+      document.querySelectorAll('.tabs button').forEach(b => b.classList.remove('active'));
+      const target = document.getElementById(id);
+      if (target) target.classList.add('active');
+      if (btn) btn.classList.add('active');
+    }
+    (function autoDetectLang() {
+      const nav = (navigator.language || '').toLowerCase();
+      let pick = 'zh-Hans';
+      if (nav.startsWith('en')) pick = 'en';
+      else if (nav.startsWith('ja')) pick = 'ja';
+      else if (nav.includes('hant') || nav.includes('tw') || nav.includes('hk')) pick = 'zh-Hant';
+      const btn = document.querySelector(`.tabs button[data-lang="${pick}"]`);
+      if (btn) showLang(pick, btn);
+    })();
+  </script>
+</body>
+</html>
